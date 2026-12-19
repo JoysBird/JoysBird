@@ -1,6 +1,26 @@
 ## Hi there 👋
 
 <!--
+| Category | Technologies |
+| --- | --- |
+| Engine | Unity, Unreal Engine |
+| Language | C# |
+| Networking | Photon PUN |
+| Version Control | Git, GitHub |
+
+## Projects
+
+### Chameleon Warrior
+
+2D 턴제 카드 기반 로그라이크 게임
+
+- 카드 기반 턴제 전투 시스템
+- 랜덤 노드 맵 생성
+- 이벤트 및 보상 시스템
+- 인벤토리 시스템
+- 세이브 및 로드 시스템
+
+[GitHub Repository](https://github.com/JoysBird/Chameleon)
 **JoysBird/JoysBird** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
