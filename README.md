@@ -27,10 +27,9 @@
 
 ### GitHub Stats
 
-<p align="center">
-  <img width="47%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoysBird&amp;layout=compact&amp;langs_count=6&amp;theme=github_dark&amp;card_width=360" alt="Most Used Languages" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=JoysBird&amp;show_icons=true&amp;theme=github_dark&amp;include_all_commits=true&amp;rank_icon=github&amp;card_width=360" alt="JoysBird's GitHub Stats" />
-</p>
+<img src="assets/github-stats.svg" width="100%" alt="2027-01-02 Chameleon 언어 비율 및 JoysBird GitHub 활동 통계">
+
+<sub>2027-01-02 공개 데이터 기준 · <a href="https://github.com/JoysBird?tab=overview#js-contribution-activity-description">최신 기여 활동</a> · <a href="https://github.com/JoysBird/Chameleon">최신 언어 비율</a></sub>
 
 ---
 
