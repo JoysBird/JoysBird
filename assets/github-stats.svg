@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-labelledby="t d">
+<title id="t">Chameleon language breakdown and JoysBird GitHub activity</title>
+<desc id="d">C sharp 52.5%, ShaderLab 39.4%, HLSL 8.1%. 151 contributions in the past year, 7 pull requests authored, 2 public repositories and 0 stars received. Snapshot January 2, 2027.</desc>
+<defs><clipPath id="bar"><rect x="32" y="99" width="454" height="15" rx="7.5"/></clipPath></defs>
+<g font-family="Verdana,DejaVu Sans,sans-serif">
+  <rect x="1" y="1" width="526" height="298" rx="14" fill="#142524" stroke="#37584E" stroke-width="2"/>
+  <rect x="553" y="1" width="526" height="298" rx="14" fill="#142524" stroke="#37584E" stroke-width="2"/>
+  <text x="32" y="42" font-size="24" font-weight="bold" fill="#F4D28A">Most Used Languages</text>
+  <text x="32" y="70" font-size="16" fill="#B6CCC3">Chameleon · default branch</text>
+  <g clip-path="url(#bar)"><rect x="32" y="99" width="238.35" height="15" fill="#A17AEA"/><rect x="270.35" y="99" width="178.876" height="15" fill="#5BB89A"/><rect x="449.226" y="99" width="36.774" height="15" fill="#E0B86A"/></g>
+  <g fill="#E6F0E9" font-size="19">
+    <circle cx="42" cy="154" r="8" fill="#A17AEA"/><text x="62" y="161">C#</text><text x="486" y="161" text-anchor="end" font-weight="bold">52.5%</text>
+    <circle cx="42" cy="193" r="8" fill="#5BB89A"/><text x="62" y="200">ShaderLab</text><text x="486" y="200" text-anchor="end" font-weight="bold">39.4%</text>
+    <circle cx="42" cy="232" r="8" fill="#E0B86A"/><text x="62" y="239">HLSL</text><text x="486" y="239" text-anchor="end" font-weight="bold">8.1%</text>
+  </g>
+  <text x="32" y="274" font-size="13" fill="#9EB8AC">Source: GitHub language analysis</text>
+  <text x="585" y="42" font-size="24" font-weight="bold" fill="#F4D28A">GitHub Activity</text>
+  <text x="585" y="70" font-size="16" fill="#B6CCC3">JoysBird · public activity</text>
+  <g fill="#E6F0E9" font-size="18">
+    <text x="585" y="111">Contributions · past year</text><text x="1046" y="111" text-anchor="end" font-weight="bold" fill="#F4D28A">151</text>
+    <path d="M585 123h461" stroke="#37584E"/>
+    <text x="585" y="153">Pull requests authored</text><text x="1046" y="153" text-anchor="end" font-weight="bold" fill="#F4D28A">7</text>
+    <path d="M585 165h461" stroke="#37584E"/>
+    <text x="585" y="195">Public repositories</text><text x="1046" y="195" text-anchor="end" font-weight="bold" fill="#F4D28A">2</text>
+    <path d="M585 207h461" stroke="#37584E"/>
+    <text x="585" y="237">Repository stars received</text><text x="1046" y="237" text-anchor="end" font-weight="bold" fill="#F4D28A">0</text>
+  </g>
+  <text x="585" y="274" font-size="13" fill="#9EB8AC">Snapshot · 2027-01-02</text>
+</g>
+</svg>
